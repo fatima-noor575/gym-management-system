@@ -122,5 +122,3 @@ ID: M001 | Name: Ali Khan | Age: 25 | Membership: Premium ($50/month) | Phone: 0
 - `README.md` - This file
 
 ---
-
-**Good luck with your OOP Lab Exam!**
